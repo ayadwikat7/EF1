@@ -5,19 +5,25 @@
 namespace app1.Migrations
 {
     /// <inheritdoc />
-    public partial class productsTabke : Migration
+    public partial class TaskOne : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
+            migrationBuilder.DropColumn(
+                name: "Description",
+                table: "categories");
+
             migrationBuilder.CreateTable(
                 name: "products",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
-                    ProductName = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    QuantityPerUnit = table.Column<string>(type: "nvarchar(max)", nullable: false)
+                    ProductName = table.Column<string>(type: "varchar(50)", nullable: false),
+                    ProductDescription = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    price = table.Column<int>(type: "int", nullable: false),
+                    rate = table.Column<int>(type: "int", nullable: true)
                 },
                 constraints: table =>
                 {
@@ -30,6 +36,13 @@ namespace app1.Migrations
         {
             migrationBuilder.DropTable(
                 name: "products");
+
+            migrationBuilder.AddColumn<string>(
+                name: "Description",
+                table: "categories",
+                type: "nvarchar(max)",
+                nullable: false,
+                defaultValue: "");
         }
     }
 }

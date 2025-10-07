@@ -11,8 +11,8 @@ using app1.Data;
 namespace app1.Migrations
 {
     [DbContext(typeof(applicationDbContextcs))]
-    [Migration("20251005201606_productsTabke")]
-    partial class productsTabke
+    [Migration("20251007142012_TaskOne")]
+    partial class TaskOne
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -36,10 +36,6 @@ namespace app1.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("Description")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
                     b.HasKey("Id");
 
                     b.ToTable("categories");
@@ -53,13 +49,19 @@ namespace app1.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<string>("ProductName")
+                    b.Property<string>("ProductDescription")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("QuantityPerUnit")
+                    b.Property<string>("ProductName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("varchar(50)");
+
+                    b.Property<int>("price")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("rate")
+                        .HasColumnType("int");
 
                     b.HasKey("Id");
 

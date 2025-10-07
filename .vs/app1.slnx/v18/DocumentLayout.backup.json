@@ -3,36 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\hp\\source\\repos\\app1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|c:\\users\\hp\\source\\repos\\app1\\app1\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|solutionrelative:app1\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|c:\\users\\hp\\source\\repos\\app1\\app1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|solutionrelative:app1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\source\\repos\\app1\\app1\\Migrations\\20251005202031_updateproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app1\\Migrations\\20251005202031_updateproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|c:\\users\\hp\\source\\repos\\app1\\app1\\migrations\\20251005201606_productstabke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|solutionrelative:app1\\migrations\\20251005201606_productstabke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|c:\\users\\hp\\source\\repos\\app1\\app1\\data\\applicationdbcontextcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|solutionrelative:app1\\data\\applicationdbcontextcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\source\\repos\\app1\\app1\\Migrations\\20251005201008_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app1\\Migrations\\20251005201008_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\source\\repos\\app1\\app1\\Migrations\\20251007142012_TaskOne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app1\\Migrations\\20251007142012_TaskOne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|c:\\users\\hp\\source\\repos\\app1\\app1\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|solutionrelative:app1\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|c:\\users\\hp\\source\\repos\\app1\\app1\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|solutionrelative:app1\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\source\\repos\\app1\\app1\\Migrations\\20251005202031_updateproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app1\\Migrations\\20251005202031_updateproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|c:\\users\\hp\\source\\repos\\app1\\app1\\app1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|solutionrelative:app1\\app1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|c:\\users\\hp\\source\\repos\\app1\\app1\\migrations\\20251005201008_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7F8BFF3-E934-9168-DF4B-6D90D984A753}|app1\\app1.csproj|solutionrelative:app1\\migrations\\20251005201008_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,11 +42,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "20251007142012_TaskOne.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Migrations\\20251007142012_TaskOne.cs",
+              "RelativeDocumentMoniker": "app1\\Migrations\\20251007142012_TaskOne.cs",
+              "ToolTip": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Migrations\\20251007142012_TaskOne.cs",
+              "RelativeToolTip": "app1\\Migrations\\20251007142012_TaskOne.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T14:20:12.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "20251005202031_updateproducts.cs",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Migrations\\20251005202031_updateproducts.cs",
               "RelativeDocumentMoniker": "app1\\Migrations\\20251005202031_updateproducts.cs",
@@ -54,38 +67,24 @@
               "RelativeToolTip": "app1\\Migrations\\20251005202031_updateproducts.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T20:20:31.398Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-05T20:20:31.398Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "20251005201606_productsTabke.cs",
-              "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Migrations\\20251005201606_productsTabke.cs",
-              "RelativeDocumentMoniker": "app1\\Migrations\\20251005201606_productsTabke.cs",
-              "ToolTip": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Migrations\\20251005201606_productsTabke.cs",
-              "RelativeToolTip": "app1\\Migrations\\20251005201606_productsTabke.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T20:16:06.588Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "products.cs",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Models\\products.cs",
               "RelativeDocumentMoniker": "app1\\Models\\products.cs",
               "ToolTip": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Models\\products.cs",
               "RelativeToolTip": "app1\\Models\\products.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA4AAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-05T20:14:46.065Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "20251005201008_initial.cs",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Migrations\\20251005201008_initial.cs",
               "RelativeDocumentMoniker": "app1\\Migrations\\20251005201008_initial.cs",
@@ -93,57 +92,55 @@
               "RelativeToolTip": "app1\\Migrations\\20251005201008_initial.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T20:10:08.743Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-05T20:10:08.743Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "Categories.cs",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Models\\Categories.cs",
               "RelativeDocumentMoniker": "app1\\Models\\Categories.cs",
               "ToolTip": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Models\\Categories.cs",
               "RelativeToolTip": "app1\\Models\\Categories.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-05T20:01:04.973Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "applicationDbContextcs.cs",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Data\\applicationDbContextcs.cs",
               "RelativeDocumentMoniker": "app1\\Data\\applicationDbContextcs.cs",
               "ToolTip": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Data\\applicationDbContextcs.cs",
               "RelativeToolTip": "app1\\Data\\applicationDbContextcs.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-05T19:43:54.923Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "app1",
+              "DocumentIndex": 6,
+              "Title": "app1.csproj",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\app1\\app1\\app1.csproj",
               "RelativeDocumentMoniker": "app1\\app1.csproj",
               "ToolTip": "C:\\Users\\hp\\source\\repos\\app1\\app1\\app1.csproj",
               "RelativeToolTip": "app1\\app1.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-05T19:40:38.612Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-05T19:40:38.612Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Program.cs",
               "RelativeDocumentMoniker": "app1\\Program.cs",
               "ToolTip": "C:\\Users\\hp\\source\\repos\\app1\\app1\\Program.cs",
               "RelativeToolTip": "app1\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAzwBAAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-05T19:40:59.597Z",
               "EditorCaption": ""
